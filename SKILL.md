@@ -3,8 +3,8 @@ name: in-person-breakthrough
 description: Convert remote rejections into opportunities through strategic physical presence using Sara Blakely's "Lobby Sit" methodology.
 license: MIT
 metadata:
+  version: 1.0.4218
   author: sethmblack
-  version: 1.0.4217
 repository: https://github.com/sethmblack/paks-skills
 keywords:
 - callbacks
